@@ -16,6 +16,7 @@ module.exports = (Command, actionHandler, messages, throttledSendMessage, immuni
                 description: 'Забанить игрока и добавить в черный список.',
                 aliases: ['бан'],
                 owner: PLUGIN_OWNER_ID,
+                permissions: PERMISSIONS.BAN,
                 args: [{
                         name: 'игрок',
                         type: 'string',

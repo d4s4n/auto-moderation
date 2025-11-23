@@ -16,6 +16,7 @@ module.exports = (Command, actionHandler, messages, throttledSendMessage, immuni
                 description: 'Выдать предупреждение игроку.',
                 aliases: ['варн'],
                 owner: PLUGIN_OWNER_ID,
+                permissions: PERMISSIONS.WARN,
                 args: [{
                         name: 'игрок',
                         type: 'string',

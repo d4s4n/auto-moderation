@@ -1,6 +1,6 @@
 {
   "name": "auto-moderation",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Система модерации: защита от спама, предупреждения и баны.",
   "main": "index.js",
   "author": "I_Sahorok/merka",
@@ -102,5 +102,9 @@
             "path": "dashboard"
         }
     ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/d4s4n/auto-moderation"
   }
 }
