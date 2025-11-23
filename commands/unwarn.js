@@ -16,6 +16,7 @@ module.exports = (Command, messages, throttledSendMessage, dataManager) => {
                 description: 'Снять все предупреждения с игрока.',
                 aliases: ['анварн'],
                 owner: PLUGIN_OWNER_ID,
+                permissions: PERMISSIONS.WARN,
                 args: [{
                     name: 'игрок',
                     type: 'string',

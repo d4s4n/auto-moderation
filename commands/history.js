@@ -16,6 +16,7 @@ module.exports = (Command, messages, throttledSendMessage, dataManager) => {
                 description: 'Посмотреть историю наказаний игрока.',
                 aliases: ['история'],
                 owner: PLUGIN_OWNER_ID,
+                permissions: PERMISSIONS.WARN,
                 args: [{
                     name: 'игрок',
                     type: 'string',

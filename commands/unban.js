@@ -16,6 +16,7 @@ module.exports = (Command, messages, throttledSendMessage, dataManager) => {
                 description: 'Разбанить игрока и убрать из черного списка.',
                 aliases: ['анбан'],
                 owner: PLUGIN_OWNER_ID,
+                permissions: PERMISSIONS.BAN,
                 args: [{
                     name: 'игрок',
                     type: 'string',
